@@ -23,10 +23,10 @@ https://landbot.online/v3/H-3371920-641WF8IN1ANSZSIW/index.html
 ## 📷 Screenshots
 
 ### Chatbot Home Screen
-(Add screenshot here later)
+![Home](home.png)
 
 ### Conversation Example
-(Add screenshot here later)
+![Conversation](conversation.png)
 
 ## 🎥 Example Queries
 - Recommend action movies
